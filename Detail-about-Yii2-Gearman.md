@@ -6,7 +6,7 @@
 }`
 
 Notice: if you install fail through composer you can direct download the source code into <root>/vender/ subfolder make sure the structure like this:
-`
+>
 [root@xxxx shakura]# tree
 .
 -- yii2-gearman
@@ -14,7 +14,7 @@ Notice: if you install fail through composer you can direct download the source 
     |-- BootstrapInterface.php
     |-- Client.php
     ...
-`
+>
 #####2. about the gearman config just fill into common/config/main.php, it doesn't need withe to other module's config
 
 #####3. create a new job on common/jobs
