@@ -22,6 +22,6 @@ Notice: if you install fail through composer you can direct download the source 
 #####4. create a client in any web or console controller
 
 #####5. the steps to run 
-  * use gearmand -d to start gearman server
-  * use ./yii gearman/start 1 to register function
+  * use `gearmand -d` to start gearman server
+  * use `./yii gearman/start 1` to register function
   * exec your test function to call the job
