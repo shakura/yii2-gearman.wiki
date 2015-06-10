@@ -7,8 +7,7 @@
 
 Notice: if you install fail through composer you can direct download the source code into <root>/vender/ subfolder make sure the structure like this:
 ```
-[root@xxxx shakura]# tree
-.
+shakura
 -- yii2-gearman
     |-- Application.php
     |-- BootstrapInterface.php
